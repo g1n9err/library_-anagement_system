@@ -1,3 +1,4 @@
 library_app
 *.o
 *.txt
+library

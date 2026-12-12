@@ -30,8 +30,7 @@ static void printHelp() {
 
 ConsoleUI::ConsoleUI(Library& library, PublicationFactory& factory)
     : library_(library)
-    , factory_(factory) {
-}
+    , factory_(factory) {}
 
 void ConsoleUI::run() {
     std::string line;
@@ -183,7 +182,7 @@ void ConsoleUI::handleStats(const std::vector<std::string>&) {
 
     std::cout << "Total publications: " << s.total << "\n";
     for (const auto& entry : s.byType) {
-        std::cout << "  " << entry.first << ": " << entry.second << "\n";
+        std::cout << " - " << entry.first << ": " << entry.second << "\n";
     }
     std::cout << "Available physical: " << s.availablePhysical << "\n";
     std::cout << "Borrowed physical: " << s.borrowedPhysical << "\n";
